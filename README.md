@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |YOGESH A R | **Reg. No.:** | 212225230312|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 17/11/2026| **Batch / Section:** |26OD2248 |
 
 ---
 
@@ -53,93 +53,18 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier without filter
 
-*[ Insert the half wave rectifier without filter circuit diagram here ]*
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/f4e375c4-2d66-4725-91a1-811e21d19a64" />
 
 **Figure 1:** Half wave rectifier without filter
 
 ### Half wave rectifier with filter
 
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/7ae514b8-7db7-4360-895c-544f10971eb1" />
 
 **Figure 2:** Half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter
 
-*[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/d3835e36-8d32-46a7-b36e-a33701189cb7" />
 
-**Figure 3:** Full wave bridge rectifier without filter
-
-### Full wave bridge rectifier with filter
-
-*[ Insert the full wave bridge rectifier with filter circuit diagram here ]*
-
-**Figure 4:** Full wave bridge rectifier with filter
-
-## SIMULATION AND WAVEFORMS USING PROTEUS
-
-Build each rectifier in Proteus, with and without the capacitor filter. Use the virtual oscilloscope to display the input (secondary) and output waveforms together, and paste the screenshots below.
-
-### Half wave rectifier without filter – waveform
-
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
-
-**Figure 5:** Proteus waveform – half wave rectifier without filter
-
-### Half wave rectifier with filter – waveform
-
-*[ Paste the Proteus half wave rectifier with filter waveform screenshot here ]*
-
-**Figure 6:** Proteus waveform – half wave rectifier with filter
-
-### Full wave bridge rectifier without filter – waveform
-
-*[ Paste the Proteus full wave bridge rectifier without filter waveform screenshot here ]*
-
-**Figure 7:** Proteus waveform – full wave bridge rectifier without filter
-
-### Full wave bridge rectifier with filter – waveform
-
-*[ Paste the Proteus full wave bridge rectifier with filter waveform screenshot here ]*
-
-**Figure 8:** Proteus waveform – full wave bridge rectifier with filter
-
-## FORMULAE
-
-### A. Half wave rectifier
-
-- Average (DC) voltage: **Vdc = Vm / π**
-- Average (DC) current: **Idc = Im / π**
-- RMS voltage: **Vrms = Vm / 2**
-- RMS current: **Irms = Im / 2**
-- Ripple factor: **γ = √[(Vrms / Vdc)² − 1] = 1.21**
-- Rectification efficiency: **η = Pdc / Pac × 100 = (Idc² RL) / (Irms² RL) × 100 = 40.6 %**
-- Form factor: **FF = Vrms / Vdc = 1.57**
-- Peak factor: **PF = Vm / Vrms = 2**
-- Peak inverse voltage: **PIV = Vm**
-
-### B. Full wave bridge rectifier
-
-- Average (DC) voltage: **Vdc = 2Vm / π**
-- Average (DC) current: **Idc = 2Im / π**
-- RMS voltage: **Vrms = Vm / √2**
-- RMS current: **Irms = Im / √2**
-- Ripple factor: **γ = √[(Vrms / Vdc)² − 1] = 0.482**
-- Rectification efficiency: **η = Pdc / Pac × 100 = (Idc² RL) / (Irms² RL) × 100 = 81.2 %**
-- Form factor: **FF = Vrms / Vdc = 1.11**
-- Peak factor: **PF = Vm / Vrms = √2 = 1.414**
-- Peak inverse voltage: **PIV = Vm**
-
-### C. With capacitor filter
-
-- Half wave: **γ = 1 / (2√3 f C RL)**
-- Full wave bridge: **γ = 1 / (4√3 f C RL)**
-
-### D. Regulation
-
-- **% Regulation = (VNL − VFL) / VFL × 100**
-
-Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load resistance; f – supply frequency (50 Hz); C – filter capacitance; VNL – no-load voltage; VFL – full-load voltage.
-
-## RESULT
-
-Thus, the input and output waveforms of the half wave and full wave bridge rectifiers with and without filter were observed using Proteus.
+**Figure 3:** F
